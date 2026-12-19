@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Skills for Humans — Human knowledge, versioned like software">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <g transform="translate(70,95) scale(0.86)">
+    <rect width="512" height="512" rx="96" fill="#1b2340"/>
+    <path d="M150 442 C138 380 118 340 112 282 C104 200 140 118 212 84 C282 51 366 82 398 150 C412 180 414 208 408 232 L428 282 C431 290 426 297 418 298 L404 300 C410 312 408 322 400 328 C406 340 402 352 392 356 C396 372 388 386 372 390 L340 396 C332 412 330 426 330 442 Z"
+          fill="none" stroke="#3fb950" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#3fb950" stroke-width="15" stroke-linecap="round">
+      <line x1="258" y1="158" x2="258" y2="222"/>
+      <line x1="258" y1="222" x2="258" y2="292"/>
+      <line x1="258" y1="292" x2="202" y2="348"/>
+      <line x1="202" y1="348" x2="202" y2="408"/>
+      <line x1="258" y1="292" x2="318" y2="372"/>
+    </g>
+    <g fill="#3fb950">
+      <circle cx="258" cy="222" r="17"/>
+      <circle cx="258" cy="292" r="17"/>
+      <circle cx="202" cy="348" r="17"/>
+      <circle cx="202" cy="408" r="15"/>
+      <circle cx="318" cy="372" r="16"/>
+    </g>
+    <circle cx="258" cy="158" r="34" fill="#3fb950" opacity="0.25"/>
+    <circle cx="258" cy="158" r="21" fill="#56d364"/>
+  </g>
+  <text x="570" y="245" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#e6edf3">Skills for</text>
+  <text x="570" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#3fb950">Humans</text>
+  <text x="572" y="425" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" fill="#8b949e">Human knowledge, versioned</text>
+  <text x="572" y="475" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" fill="#8b949e">like software.</text>
+</svg>
