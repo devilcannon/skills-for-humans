@@ -1,0 +1,80 @@
+name: Reporte de práctica
+description: Califica una skill que practicaste, con estrellas por aspecto
+title: "[Práctica] nombre-de-la-skill vX.Y.Z"
+labels: ["reporte-de-practica"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill practicada
+      description: Nombre de la skill (carpeta) y su idioma
+      placeholder: "es/productividad/nombre-de-la-skill"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión practicada
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: dias
+    attributes:
+      label: Días practicados
+      description: ¿Cuántos días la practicaste en total?
+      placeholder: "21"
+    validations:
+      required: true
+  - type: textarea
+    id: situacion
+    attributes:
+      label: Situación de uso
+      description: ¿En qué situación real la usaste?
+    validations:
+      required: true
+  - type: dropdown
+    id: claridad
+    attributes:
+      label: "Claridad ★"
+      description: ¿El procedimiento se entiende sin releerlo tres veces?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: facilidad
+    attributes:
+      label: "Facilidad de práctica ★"
+      description: ¿El ejercicio diario encaja en tu vida real?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: utilidad
+    attributes:
+      label: "Utilidad ★"
+      description: ¿Te sirvió en la situación real para la que la descargaste?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: senales
+    attributes:
+      label: "Señales de progreso ★"
+      description: ¿Pudiste saber si ibas bien o mal sin adivinar?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: tiempo
+    attributes:
+      label: "Tiempo real ★"
+      description: ¿El tiempo diario estimado fue honesto?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: textarea
+    id: comentario
+    attributes:
+      label: Comentario
+      description: El matiz que las estrellas no capturan. ¿Qué cambiarías?
