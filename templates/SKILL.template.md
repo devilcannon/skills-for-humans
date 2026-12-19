@@ -1,42 +1,42 @@
 ---
-name: nombre-de-la-skill
-description: Qué logras con ella y cuándo usarla, en una línea
-category: productividad
-difficulty: principiante
+name: skill-name
+description: What you achieve with it and when to use it, in one line
+category: productivity
+difficulty: beginner
 daily_time: 10m
-duration: 21 días
-source: Libro / autor / experiencia de donde salió
-language: es
+duration: 21 days
+source: Book / author / experience it comes from
+language: en
 version: 1.0.0
 ---
 
-# Nombre de la skill
+# Skill name
 
-## Idea central
+## Core idea
 
-La frase que te queda. Una o dos líneas máximo.
+The sentence that sticks. One or two lines maximum.
 
-## Cuándo usarla
+## When to use it
 
-- Disparador observable: situación concreta donde aplica.
-- Otro disparador.
+- Observable trigger: a concrete situation where it applies.
+- Another trigger.
 
-## Procedimiento
+## Procedure
 
-1. Paso ejecutable.
-2. Paso ejecutable.
-3. Paso ejecutable.
+1. Executable step.
+2. Executable step.
+3. Executable step.
 
-## Práctica
+## Practice
 
-- **Ejercicio diario:** qué hacer cada día y por cuánto tiempo.
-- **Progresión:** cómo aumenta la dificultad semana a semana.
+- **Daily exercise:** what to do each day and for how long.
+- **Progression:** how difficulty increases week by week.
 
-## Señales de progreso
+## Progress signals
 
-- Vas bien si… (indicador observable)
-- Vas mal si… (indicador observable)
+- You're doing well if… (observable indicator)
+- You're doing badly if… (observable indicator)
 
-## Errores comunes
+## Common mistakes
 
-- Lo que la gente hace mal al intentarla, y cómo detectarlo.
+- What people get wrong when they try it, and how to detect it.

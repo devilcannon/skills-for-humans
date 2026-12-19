@@ -1,36 +1,38 @@
-# Contribuir a Skills for Humans
+# Contributing to Skills for Humans
 
-Gracias por querer mejorar cómo aprenden los humanos. Hay tres formas de contribuir:
+[Español](CONTRIBUTING.es.md)
 
-## 1. Practicar y calificar (la más valiosa)
+Thanks for wanting to improve how humans learn. There are three ways to contribute:
 
-La evidencia de práctica es el motor del proyecto. Si practicaste una skill:
+## 1. Practice and rate (the most valuable)
 
-1. Abre un issue con la plantilla **Reporte de práctica**.
-2. Califica con estrellas (1–5) cada aspecto: claridad, facilidad de práctica, utilidad, señales de progreso y tiempo real.
-3. Indica la **versión que practicaste**, cuántos días la practicaste y en qué situación la usaste.
+Practice evidence is the engine of this project. If you practiced a skill:
 
-Una calificación tras completar el periodo pesa más que una tras dos días: como en Airbnb, solo calificas si te hospedaste.
+1. Open an issue with the **Practice report** template.
+2. Rate each aspect with stars (1–5): clarity, ease of practice, usefulness, progress signals, and real time.
+3. State the **version you practiced**, how many days you practiced it, and the situation where you used it.
 
-## 2. Mejorar una skill existente
+A rating after completing the full period weighs more than one after two days: like Airbnb, you only rate if you stayed.
 
-- Abre un PR con el cambio. Idealmente cita las calificaciones o reportes que lo motivan.
-- Sube la `version` en el frontmatter: mayor si cambia la idea o el procedimiento de fondo; menor si mejora la práctica o las señales; parche si es redacción o traducción.
-- Si tu variante es para un contexto específico (trabajadores nocturnos, padres primerizos, estudiantes…), considera una bifurcación o una skill derivada que enlace a la original.
+## 2. Improve an existing skill
 
-## 3. Crear una skill nueva
+- Open a PR with the change. Ideally cite the ratings or reports that motivate it.
+- Bump the `version` in the frontmatter: major if the core idea or procedure changes fundamentally; minor if practice or signals improve; patch for wording or translation.
+- If your variant is for a specific context (night-shift workers, new parents, students…), consider a fork or a derived skill that links to the original.
 
-1. Copia [`templates/SKILL.template.md`](templates/SKILL.template.md) a `skills/<idioma>/<categoría>/<nombre-de-la-skill>/SKILL.md`.
-2. **Una habilidad por skill.** Un libro puede generar varias skills; el libro es la fuente, no la unidad.
-3. Secciones **obligatorias**: idea central, cuándo usarla, procedimiento y señales de progreso.
-4. La `description` debe decir en una línea qué logras y cuándo usarla. Si no cabe en una línea, la skill está mal definida.
-5. Declara `daily_time` y `duration` con honestidad: el compromiso explícito filtra expectativas.
-6. **Atribución sin copia.** La skill es una destilación con tus palabras; cita la fuente en `source`, pero no copies texto del libro.
+## 3. Create a new skill
 
-## Traducir
+1. Copy [`templates/SKILL.template.md`](templates/SKILL.template.md) to `skills/<language>/<category>/<skill-name>/SKILL.md`.
+2. **One ability per skill.** A book can generate several skills; the book is the source, not the unit.
+3. **Required** sections: core idea, when to use it, procedure, and progress signals.
+4. The `description` must say in one line what you achieve and when to use it. If it doesn't fit in one line, the skill is poorly defined.
+5. Declare `daily_time` and `duration` honestly: an explicit commitment filters expectations.
+6. **Attribution without copying.** The skill is a distillation in your own words; cite the source in `source`, but do not copy text from the book.
 
-Crea la skill en la carpeta de tu idioma (`skills/<idioma>/…`) manteniendo la misma estructura y el mismo `name` cuando sea posible. Si una mejora nace en un idioma, un PR puede propagarla a los demás.
+## Translating
 
-## Código de conducta
+Create the skill in your language folder (`skills/<language>/…`) keeping the same structure and the same `name` when possible. If an improvement is born in one language, a PR can propagate it to the others.
 
-El contenido trata sobre la vida de las personas, no solo código. Sé respetuoso, critica ideas y no personas, y recuerda que detrás de cada calificación hay alguien que practicó de verdad.
+## Code of conduct
+
+This content is about people's lives, not just code. Be respectful, critique ideas rather than people, and remember that behind every rating there is someone who actually practiced.
