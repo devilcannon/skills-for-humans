@@ -1,0 +1,14 @@
+{
+  "productivity": {
+    "es": "productividad",
+    "en": "productivity"
+  },
+  "learning": {
+    "es": "aprendizaje",
+    "en": "learning"
+  },
+  "communication": {
+    "es": "comunicacion",
+    "en": "communication"
+  }
+}

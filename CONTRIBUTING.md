@@ -24,14 +24,20 @@ A rating after completing the full period weighs more than one after two days: l
 
 1. Copy [`templates/SKILL.template.md`](templates/SKILL.template.md) to `skills/<language>/<category>/<skill-name>/SKILL.md`.
 2. **One ability per skill.** A book can generate several skills; the book is the source, not the unit.
-3. **Required** sections: core idea, when to use it, procedure, and progress signals.
+3. Fill in all six sections. Include an example, a recovery step and a measurement.
 4. The `description` must say in one line what you achieve and when to use it. If it doesn't fit in one line, the skill is poorly defined.
-5. Declare `daily_time` and `duration` honestly: an explicit commitment filters expectations.
+5. Declare `daily_minutes` and `duration_days` honestly: an explicit commitment filters expectations.
 6. **Attribution without copying.** The skill is a distillation in your own words; cite the source in `source`, but do not copy text from the book.
 
 ## Translating
 
-Create the skill in your language folder (`skills/<language>/…`) keeping the same structure and the same `name` when possible. If an improvement is born in one language, a PR can propagate it to the others.
+Keep `name` and `category`. Add a `translation` object with the original’s `source_language` and `source_version`. Update the reference after checking the changes.
+
+## Local checks
+
+Use Node.js 22 or newer. From the root run `npm ci`, `npm run validate` and `npm test`. See the [folder names](data/categories.json) and [schema](schemas/skill.schema.json). Use positive integers for minutes and days. Describe what to measure in `indicator` and when to count the practice as complete in `completion`.
+
+Choose productivity for organizing work or routines, learning for recalling or explaining knowledge, and communication for exchanging information with others. Use beginner for guided tasks, intermediate for tasks requiring prior practice and advanced for independent adaptation.
 
 ## Code of conduct
 

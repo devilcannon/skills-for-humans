@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo-256.png" alt="Skills for Humans logo" width="160">
+  <img src="assets/logo.svg" alt="Skills for Humans logo" width="160">
 </div>
 
 # Skills for Humans (SfH)

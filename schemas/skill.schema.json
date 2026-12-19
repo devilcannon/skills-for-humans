@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Skills for Humans v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "name",
+    "description",
+    "category",
+    "difficulty",
+    "daily_minutes",
+    "duration_days",
+    "source",
+    "language",
+    "version",
+    "indicator",
+    "completion"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "description": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*\\S[^\\r\\n]*$"
+    },
+    "category": {
+      "enum": [
+        "productivity",
+        "learning",
+        "communication"
+      ]
+    },
+    "difficulty": {
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ]
+    },
+    "daily_minutes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_days": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "language": {
+      "enum": [
+        "es",
+        "en"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "indicator": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "completion": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_language",
+        "source_version"
+      ],
+      "properties": {
+        "source_language": {
+          "enum": [
+            "es",
+            "en"
+          ]
+        },
+        "source_version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+        }
+      }
+    }
+  }
+}

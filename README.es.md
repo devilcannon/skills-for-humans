@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo-256.png" alt="Logo de Skills for Humans" width="160">
+  <img src="assets/logo.svg" alt="Logo de Skills for Humans" width="160">
 </div>
 
 # Skills for Humans (SfH)
@@ -44,7 +44,7 @@ skills/
   es/                  # skills en español, por categoría
   en/                  # skills en inglés
 templates/
-  SKILL.template.md    # plantilla oficial de una skill
+  SKILL.template.es.md    # plantilla oficial de una skill
 docs/
   ESPECIFICACION.md    # especificación completa del proyecto
 ```

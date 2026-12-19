@@ -2,8 +2,8 @@
 
 > *El conocimiento humano debería versionarse, practicarse y mejorarse en comunidad, al igual que el software.*
 
-**Versión del documento:** 0.2 · 19 de diciembre de 2026
-**Estado:** borrador de diseño, previo a implementación
+**Versión del documento:** 0.3 · 19 de diciembre de 2026
+**Estado:** fase 1 en desarrollo
 
 ---
 
@@ -51,55 +51,21 @@ El libro es la *fuente*; la skill es la destilación ejecutable. No es un resume
 
 ### 4.1 Plantilla
 
-```markdown
----
-name: nombre-de-la-skill
-description: Qué logras con ella y cuándo usarla, en una línea
-category: productividad
-difficulty: principiante | intermedio | avanzado
-daily_time: 10m
-duration: 21 días
-source: Libro / autor / experiencia de donde salió
-language: es
-version: 1.0.0
----
-
-# Nombre de la skill
-
-## Idea central
-La frase que te queda. Una o dos líneas máximo.
-
-## Cuándo usarla
-- Disparadores observables: situaciones concretas donde aplica.
-
-## Procedimiento
-1. Paso ejecutable...
-2. Paso ejecutable...
-
-## Práctica
-- Ejercicio diario y cómo progresa semana a semana.
-
-## Señales de progreso
-- Vas bien si... (indicadores observables)
-- Vas mal si...
-
-## Errores comunes
-- Lo que la gente hace mal al intentarla.
-```
+Usa la [plantilla ES](../templates/SKILL.template.es.md) o [EN](../templates/SKILL.template.md), el [esquema v1](../schemas/skill.schema.json) y la [taxonomía de fase 1](fase-1.md).
 
 ### 4.2 Razonamiento de cada pieza
 
 | Pieza | Función |
 |---|---|
 | `description` | Disparador: lo primero que se lee para decidir "esto me sirve ahora". Si no se resume en una línea cuándo usarla, la skill está mal definida. |
-| `daily_time` / `duration` | El compromiso explícito: filtra expectativas antes de empezar. |
+| `daily_minutes` / `duration_days` | El compromiso explícito: filtra expectativas antes de empezar. |
 | `version` | La comunidad mejora el procedimiento con evidencia; la práctica personal queda atada a una versión conocida. |
 | `source` | Atribución honesta. La skill nace de una fuente, pero no es la fuente. |
 | Señales en dos direcciones | "Vas mal si" detecta el error temprano: es la mitad de la retroalimentación. |
 
 ### 4.3 Mínimo obligatorio
 
-Para aceptar una skill nueva (PR), son **obligatorias**: idea central, cuándo usarla, procedimiento y señales de progreso. El resto (práctica detallada, errores comunes) puede nacer básico y crecer con la comunidad.
+El núcleo conceptual incluye idea central, cuándo usarla, procedimiento y señales de progreso. Para publicar en el catálogo v1 se requieren además práctica y errores comunes.
 
 ### 4.4 Estructura del repositorio
 
@@ -142,7 +108,7 @@ Llenar un archivo de bitácora es evidencia débil: nadie lo lee completo. En su
 | **Facilidad de práctica** | ¿El ejercicio diario encaja en la vida real? | El diseño de la práctica |
 | **Utilidad** | ¿Sirvió en la situación real para la que se descargó? | La idea central / disparadores |
 | **Señales de progreso** | ¿Pudiste saber si ibas bien o mal sin adivinar? | La sección de señales |
-| **Tiempo real** | ¿El tiempo diario estimado fue honesto? | Los metadatos `daily_time` / `duration` |
+| **Tiempo real** | ¿El tiempo diario estimado fue honesto? | Los metadatos `daily_minutes` / `duration_days` |
 
 Ejemplo de lectura: 5★ en utilidad y 2★ en claridad = la idea es buena, la redacción falla. Ningún libro puede recibir esa señal.
 
@@ -161,11 +127,11 @@ Ejemplo de lectura: 5★ en utilidad y 2★ en claridad = la idea es buena, la r
 
 El repositorio es la *fuente de verdad*; la web es la *capa de experiencia*. El proyecto dejó de ser "un simple repositorio" en cuanto apareció el seguimiento de práctica y la calificación: eso ya es un producto web.
 
-### Fase 0 — Definición (actual)
+### Fase 0 — Definición
 - [x] Formato de skill y mínimo obligatorio
 - [x] Sistema de calificación por aspectos
 - [x] Nombre del proyecto: **Skills for Humans (SfH)**
-- [ ] Categorías iniciales (taxonomía cerrada y corta)
+- [x] Categorías iniciales (taxonomía cerrada y corta)
 
 ### Fase 1 — MVP: repo + sitio estático
 Objetivo: validar que la gente practica y califica, sin construir cuentas ni backend.

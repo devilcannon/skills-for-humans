@@ -1,13 +1,16 @@
 ---
+schema_version: 1
 name: skill-name
 description: What you achieve with it and when to use it, in one line
 category: productivity
 difficulty: beginner
-daily_time: 10m
-duration: 21 days
+daily_minutes: 10
+duration_days: 21
 source: Book / author / experience it comes from
 language: en
 version: 1.0.0
+indicator: What to count and what to compare it with
+completion: State the minimum action and number of days required
 ---
 
 # Skill name
@@ -31,6 +34,8 @@ The sentence that sticks. One or two lines maximum.
 
 - **Daily exercise:** what to do each day and for how long.
 - **Progression:** how difficulty increases week by week.
+- **Missed day:** explain how to resume the minimum action.
+- **Tracking:** give a baseline and final measurement example.
 
 ## Progress signals
 

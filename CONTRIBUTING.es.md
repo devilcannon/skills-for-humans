@@ -20,16 +20,20 @@ Una calificación tras completar el periodo pesa más que una tras dos días: co
 
 ## 3. Crear una skill nueva
 
-1. Copia [`templates/SKILL.template.md`](templates/SKILL.template.md) a `skills/<idioma>/<categoría>/<nombre-de-la-skill>/SKILL.md`.
+1. Copia [`templates/SKILL.template.es.md`](templates/SKILL.template.es.md) a `skills/<idioma>/<categoría>/<nombre-de-la-skill>/SKILL.md`.
 2. **Una habilidad por skill.** Un libro puede generar varias skills; el libro es la fuente, no la unidad.
-3. Secciones **obligatorias**: idea central, cuándo usarla, procedimiento y señales de progreso.
+3. Completa las seis secciones de la plantilla. Incluye un ejemplo, una forma de retomar la práctica y una medición.
 4. La `description` debe decir en una línea qué logras y cuándo usarla. Si no cabe en una línea, la skill está mal definida.
-5. Declara `daily_time` y `duration` con honestidad: el compromiso explícito filtra expectativas.
+5. Declara `daily_minutes` y `duration_days` con honestidad: el compromiso explícito filtra expectativas.
 6. **Atribución sin copia.** La skill es una destilación con tus palabras; cita la fuente en `source`, pero no copies texto del libro.
 
 ## Traducir
 
-Crea la skill en la carpeta de tu idioma (`skills/<idioma>/…`) manteniendo la misma estructura y el mismo `name` cuando sea posible. Si una mejora nace en un idioma, un PR puede propagarla a los demás.
+Conserva `name` y `category`. Añade `translation` con `source_language` y `source_version` del original. Actualiza la referencia después de revisar los cambios.
+
+## Validación local
+
+Usa Node.js 22 o posterior. Desde la raíz ejecuta `npm ci`, `npm run validate` y `npm test`. Consulta la [taxonomía](docs/fase-1.md) y el [esquema](schemas/skill.schema.json). Los tiempos se expresan en enteros positivos. Escribe en `indicator` qué observar y en `completion` cuándo dar la práctica por completada.
 
 ## Código de conducta
 
