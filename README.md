@@ -19,6 +19,12 @@ Humans learn skills through many methods; one of them is books. But a book deliv
 
 The book is the *source*; the skill is the distillation. It is not a summary: a summary compresses content, a skill turns it into an execution system.
 
+## Skills catalog
+
+| Skill | Category | Time | Duration | Source |
+|---|---|---|---|---|
+| [Habit Stacking](skills/en/productivity/habit-stacking/SKILL.md) — attach a new habit to one you already do every day | productivity | 5m/day | 21 days | *Atomic Habits* — James Clear |
+
 ## How the community works
 
 - **Always the latest version.** Every skill is versioned. If something in a previous version was better, open a PR to bring it back or fork your own variant — the open source model applied to learning.

@@ -1,0 +1,80 @@
+name: Practice report
+description: Rate a skill you practiced, with stars per aspect
+title: "[Practice] skill-name vX.Y.Z"
+labels: ["practice-report"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill practiced
+      description: Skill name (folder) and its language
+      placeholder: "en/productivity/skill-name"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version practiced
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: days
+    attributes:
+      label: Days practiced
+      description: How many days did you practice it in total?
+      placeholder: "21"
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situation of use
+      description: In what real situation did you use it?
+    validations:
+      required: true
+  - type: dropdown
+    id: clarity
+    attributes:
+      label: "Clarity ★"
+      description: Is the procedure understandable without rereading it three times?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: ease
+    attributes:
+      label: "Ease of practice ★"
+      description: Does the daily exercise fit into your real life?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: usefulness
+    attributes:
+      label: "Usefulness ★"
+      description: Did it help in the real situation you downloaded it for?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: signals
+    attributes:
+      label: "Progress signals ★"
+      description: Could you tell whether you were doing well or badly without guessing?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: dropdown
+    id: time
+    attributes:
+      label: "Real time ★"
+      description: Was the estimated daily time honest?
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment
+      description: The nuance stars cannot capture. What would you change?

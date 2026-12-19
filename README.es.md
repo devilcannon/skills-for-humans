@@ -21,6 +21,12 @@ Los humanos aprendemos habilidades por varios métodos; uno de ellos son los lib
 
 El libro es la *fuente*; la skill es la destilación. No es un resumen: un resumen comprime contenido, una skill lo convierte en un sistema de ejecución.
 
+## Catálogo de skills
+
+| Skill | Categoría | Tiempo | Duración | Fuente |
+|---|---|---|---|---|
+| [Encadenar hábitos](skills/es/productividad/habit-stacking/SKILL.md) — encadena un hábito nuevo a uno que ya haces a diario | productividad | 5 min/día | 21 días | *Hábitos atómicos* — James Clear |
+
 ## Cómo funciona la comunidad
 
 - **Siempre la última versión.** Cada skill se versiona. Si algo de una versión anterior era mejor, se propone un PR para reintegrarlo o se crea una bifurcación (fork) con tu variante — el modelo open source aplicado al aprendizaje.
