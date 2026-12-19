@@ -5,6 +5,8 @@
     "node": ">=22"
   },
   "scripts": {
+    "test:browser": "node scripts/browser-check.cjs",
+    "ratings": "node scripts/aggregate-reports.mjs",
     "validate": "node scripts/validate.mjs",
     "test": "node --test",
     "catalog": "node scripts/build-catalog.mjs --write",
@@ -15,5 +17,8 @@
     "ajv": "^8.20.0",
     "markdown-it": "^15.1.1",
     "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
   }
 }

@@ -1,7 +1,7 @@
 name: Reporte de práctica
 description: Califica una skill que practicaste, con estrellas por aspecto
 title: "[Práctica] nombre-de-la-skill vX.Y.Z"
-labels: ["reporte-de-practica"]
+labels: ["practice-report"]
 body:
   - type: markdown
     attributes:

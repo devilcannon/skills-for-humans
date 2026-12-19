@@ -26,4 +26,10 @@ La fuente editorial es cada SKILL.md bajo skills/. El generador de Node.js usa e
 
 Cada ficha muestra el identificador y la versión junto al botón de GitHub. Antes de enviar un informe real, comprueba los campos y evita datos personales. Los formularios mantienen las cinco valoraciones de 1 a 5. Estado es obligatorio. Minutos reales, resultados inicial y final y motivo de abandono son opcionales.
 
-Los [ejemplos sintéticos](../tests/fixtures/reports.json) sirven para probar ambos idiomas sin publicar issues ficticios. Las etiquetas necesarias son practice-report y reporte-de-practica. Verifica su existencia en GitHub antes del piloto. El agregador deberá admitir también los informes previos sin estado.
+Los [ejemplos sintéticos](../tests/fixtures/reports.json) sirven para probar ambos idiomas sin publicar issues ficticios. Ambos formularios usan practice-report. El agregador también reconoce reporte-de-practica e informes previos sin estado. Consulta la [guía de calificaciones](calificaciones.md).
+
+## Búsqueda y accesibilidad
+
+Abre /es/ para el catálogo español o / para la portada inglesa. El buscador ignora mayúsculas y tildes y combina palabras de título, descripción, autor y categoría. Los filtros se aplican simultáneamente. El límite de minutos es inclusivo. La URL conserva la selección al recargar o cambiar de idioma. Las fichas siguen siendo legibles sin JavaScript.
+
+Ejecuta `npm run build` y después `npm run test:browser` con Edge en Windows o Chrome en Linux. El recorrido prueba teclado, filtros, recarga y rutas a 360 y 1280 píxeles.

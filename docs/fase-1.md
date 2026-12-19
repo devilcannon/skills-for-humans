@@ -52,4 +52,4 @@ npm run validate
 npm test
 ```
 
-La referencia previa a esta semana es [94a2dd8](https://github.com/devilcannon/skills-for-humans/tree/94a2dd85f6f663003d818945409076f09c7e0283). Pages publica desde la raíz de main. Durante la revisión, el dominio respondió por HTTPS con estado 200 y la opción de forzar HTTPS estaba desactivada. Los formularios necesitan las etiquetas practice-report y reporte-de-practica. La automatización de CI y la agregación de reportes corresponden a las semanas siguientes.
+La referencia previa a esta semana es [94a2dd8](https://github.com/devilcannon/skills-for-humans/tree/94a2dd85f6f663003d818945409076f09c7e0283). Pages publica desde la raíz de main. Durante la revisión, el dominio respondió por HTTPS con estado 200 y la opción de forzar HTTPS estaba desactivada. Ambos formularios usan la etiqueta practice-report. Consulta la [guía de calificaciones](calificaciones.md).
