@@ -1,46 +1,46 @@
 # Skills for Humans (SfH)
 
-> *El conocimiento humano debería versionarse, practicarse y mejorarse en comunidad, al igual que el software.*
->
 > *Human knowledge should be versioned, practiced, and improved in community, just like software.*
 
-## Qué es esto
+[Español](README.es.md)
 
-Los humanos aprendemos habilidades por varios métodos; uno de ellos son los libros. Pero un libro entrega conocimiento *declarativo* (qué hacer y por qué), no conocimiento *procedimental* (cómo ejecutarlo, cuándo aplicarlo, cómo saber si vas bien). El resultado típico: cientos de páginas leídas y una sola frase que queda como aprendizaje, sin plan de ejecución ni retroalimentación.
+## What is this
 
-**Skills for Humans** es un punto medio entre una *skill de IA* y el aprendizaje de un libro. Cada skill es una habilidad atómica destilada en un formato ejecutable:
+Humans learn skills through many methods; one of them is books. But a book delivers *declarative* knowledge (what to do and why), not *procedural* knowledge (how to execute it, when to apply it, how to tell if you're doing it right). The typical result: hundreds of pages read and a single sentence that sticks as the lesson, with no execution plan and no feedback.
 
-- **Idea central** — la frase que te queda, en una o dos líneas.
-- **Cuándo usarla** — disparadores observables.
-- **Procedimiento** — pasos ejecutables, no teoría.
-- **Práctica** — ejercicio diario con progresión, tiempo y duración explícitos.
-- **Señales de progreso** — cómo saber si vas bien *y* si vas mal.
-- **Errores comunes** — lo que la gente hace mal al intentarla.
+**Skills for Humans** is a middle ground between an *AI skill* and learning from a book. Each skill is one atomic ability distilled into an executable format:
 
-El libro es la *fuente*; la skill es la destilación. No es un resumen: un resumen comprime contenido, una skill lo convierte en un sistema de ejecución.
+- **Core idea** — the sentence that sticks, in one or two lines.
+- **When to use it** — observable triggers.
+- **Procedure** — executable steps, not theory.
+- **Practice** — a daily exercise with progression, explicit time and duration.
+- **Progress signals** — how to tell if you're doing well *and* if you're doing badly.
+- **Common mistakes** — what people get wrong when they try it.
 
-## Cómo funciona la comunidad
+The book is the *source*; the skill is the distillation. It is not a summary: a summary compresses content, a skill turns it into an execution system.
 
-- **Siempre la última versión.** Cada skill se versiona. Si algo de una versión anterior era mejor, se propone un PR para reintegrarlo o se crea una bifurcación (fork) con tu variante — el modelo open source aplicado al aprendizaje.
-- **Mejora con evidencia.** Quien practica una skill la califica con estrellas por aspecto (claridad, facilidad de práctica, utilidad, señales de progreso, tiempo real), como se califica una estadía de Airbnb. La calificación por aspectos es un diagnóstico: dice exactamente qué sección hay que corregir.
-- **Sin importar el idioma.** La estructura es universal; el contenido se traduce por carpetas (`skills/es/`, `skills/en/`, …). Cualquier humano puede ayudar a mejorar.
+## How the community works
 
-## Estructura
+- **Always the latest version.** Every skill is versioned. If something in a previous version was better, open a PR to bring it back or fork your own variant — the open source model applied to learning.
+- **Improvement through evidence.** Whoever practices a skill rates it with stars per aspect (clarity, ease of practice, usefulness, progress signals, real time), the way you rate an Airbnb stay. Aspect-based ratings are a diagnosis: they say exactly which section needs fixing.
+- **Regardless of language.** The structure is universal; content is translated by folder (`skills/es/`, `skills/en/`, …). Any human can help improve it.
+
+## Structure
 
 ```
 skills/
-  es/                  # skills en español, por categoría
-  en/                  # skills en inglés
+  es/                  # skills in Spanish, by category
+  en/                  # skills in English
 templates/
-  SKILL.template.md    # plantilla oficial de una skill
+  SKILL.template.md    # official skill template
 docs/
-  ESPECIFICACION.md    # especificación completa del proyecto
+  ESPECIFICACION.md    # full project specification (Spanish)
 ```
 
-## Contribuir
+## Contributing
 
-Lee [CONTRIBUTING.md](CONTRIBUTING.md). En resumen: usa la plantilla, una habilidad por skill, y trae evidencia de práctica cuando propongas cambios.
+Read [CONTRIBUTING.md](CONTRIBUTING.md). In short: use the template, one ability per skill, and bring practice evidence when you propose changes.
 
-## Licencia
+## License
 
-El contenido de las skills se publica bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): puedes compartirlo y adaptarlo, con atribución y bajo la misma licencia.
+Skill content is published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you may share and adapt it, with attribution and under the same license.
