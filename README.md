@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/logo-512.png" alt="Skills for Humans logo" width="160">
+</div>
+
 # Skills for Humans (SfH)
 
 > *Human knowledge should be versioned, practiced, and improved in community, just like software.*

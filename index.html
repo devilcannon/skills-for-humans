@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Skills for Humans (SfH)</title>
 <meta name="description" content="Human knowledge should be versioned, practiced, and improved in community, just like software.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/logo-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
   :root{
     --bg:#0d1117; --surface:#161b22; --border:#30363d;
@@ -16,7 +19,8 @@
   a:hover{text-decoration:underline}
   .wrap{max-width:880px;margin:0 auto;padding:0 24px}
   header{padding:20px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:700;font-size:1.1rem}
+  .logo{font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
+  .logo img{width:36px;height:36px;border-radius:8px}
   .logo span{color:var(--accent)}
   nav a{margin-left:20px;color:var(--muted);font-size:.95rem}
   .hero{padding:80px 0 56px;text-align:center}
@@ -49,7 +53,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="logo">Skills for <span>Humans</span></div>
+    <div class="logo"><img src="assets/logo-512.png" alt="Skills for Humans logo">Skills for <span>Humans</span></div>
     <nav>
       <a href="#problem">Problem</a>
       <a href="#how">How it works</a>
