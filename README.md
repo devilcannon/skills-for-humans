@@ -25,9 +25,11 @@ The book is the *source*; the skill is the distillation. It is not a summary: a 
 
 ## Skills catalog
 
+<!-- catalog:start -->
 | Skill | Category | Time | Duration | Source |
 |---|---|---|---|---|
-| [Habit Stacking](skills/en/productivity/habit-stacking/SKILL.md) — attach a new habit to one you already do every day | productivity | 5m/day | 21 days | *Atomic Habits* — James Clear |
+| [Habit Stacking](skills/en/productivity/habit-stacking/SKILL.md) | productivity | 5 min/day | 21 days | Atomic Habits — James Clear |
+<!-- catalog:end -->
 
 ## How the community works
 

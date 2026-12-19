@@ -1,0 +1,33 @@
+[
+  {
+    "language": "es",
+    "skill": "es/aprendizaje/active-recall",
+    "version": "1.0.0",
+    "status": "Completada",
+    "dias": "12",
+    "minutes": "9",
+    "situacion": "Repaso de apuntes",
+    "claridad": "5",
+    "facilidad": "4",
+    "utilidad": "5",
+    "senales": "4",
+    "tiempo": "5",
+    "baseline": "2/5",
+    "final": "4/5"
+  },
+  {
+    "language": "en",
+    "skill": "en/productivity/habit-stacking",
+    "version": "1.1.0",
+    "status": "Abandoned",
+    "days": "3",
+    "minutes": "5",
+    "situation": "Morning reading",
+    "clarity": "4",
+    "ease": "2",
+    "usefulness": "3",
+    "signals": "5",
+    "time": "4",
+    "reason": "My daily schedule changed."
+  }
+]

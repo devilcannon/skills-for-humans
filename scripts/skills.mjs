@@ -71,8 +71,16 @@ export function catalog() {
   return readdirSync('skills', { recursive: true })
     .map(p => 'skills/' + p.replaceAll('\\', '/'))
     .filter(p => p.endsWith('/SKILL.md'))
+    .sort()
     .map(path => {
-      try { return parseSkill(read(path), path) }
+      try {
+        const text = read(path).replaceAll('\r\n', '\n')
+        const meta = parseSkill(text, path)
+        const body = text.slice(text.indexOf('\n---\n') + 5).trim()
+        const title = body.match(/^# (.+)$/m)?.[1].trim()
+        if (!title || !body.startsWith('# ')) throw Error('Missing title')
+        return { ...meta, title, body, path, url: '/' + meta.language + '/skills/' + meta.name + '/' }
+      }
       catch (error) { throw Error(path + ': ' + error.message) }
     })
 }

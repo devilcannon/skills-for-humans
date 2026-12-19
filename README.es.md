@@ -27,9 +27,13 @@ El libro es la *fuente*; la skill es la destilación. No es un resumen: un resum
 
 ## Catálogo de skills
 
+<!-- catalog:start -->
 | Skill | Categoría | Tiempo | Duración | Fuente |
 |---|---|---|---|---|
-| [Encadenar hábitos](skills/es/productividad/habit-stacking/SKILL.md) — encadena un hábito nuevo a uno que ya haces a diario | productividad | 5 min/día | 21 días | *Hábitos atómicos* — James Clear |
+| [Recordar sin consultar apuntes](skills/es/aprendizaje/active-recall/SKILL.md) | aprendizaje | 10 min/día | 14 días | Make It Stick — Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel. Ejercicio y registro diseñados para SfH. |
+| [Encadenar hábitos (Habit Stacking)](skills/es/productividad/habit-stacking/SKILL.md) | productividad | 5 min/día | 21 días | Hábitos atómicos — James Clear |
+| [Definir la siguiente acción](skills/es/productividad/next-action/SKILL.md) | productividad | 5 min/día | 7 días | Organízate con eficacia (Getting Things Done) — David Allen. Ejercicio y registro diseñados para SfH. |
+<!-- catalog:end -->
 
 ## Cómo funciona la comunidad
 

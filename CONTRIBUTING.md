@@ -42,3 +42,7 @@ Choose productivity for organizing work or routines, learning for recalling or e
 ## Code of conduct
 
 This content is about people's lives, not just code. Be respectful, critique ideas rather than people, and remember that behind every rating there is someone who actually practiced.
+
+## Update the catalog
+
+Run `npm run catalog` to refresh both README tables and generate the site in `dist/`. Commit the tables with your PR. Run `npm run check` before pushing. CI compares skill versions against the PR base and checks that two builds match.

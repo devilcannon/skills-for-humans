@@ -38,3 +38,7 @@ Usa Node.js 22 o posterior. Desde la raíz ejecuta `npm ci`, `npm run validate` 
 ## Código de conducta
 
 El contenido trata sobre la vida de las personas, no solo código. Sé respetuoso, critica ideas y no personas, y recuerda que detrás de cada calificación hay alguien que practicó de verdad.
+
+## Actualizar el catálogo
+
+Ejecuta `npm run catalog` para regenerar las tablas de ambos README y el sitio en `dist/`. Incluye las tablas actualizadas en el PR. Ejecuta `npm run check` antes de subir los cambios. Consulta la [guía del generador](docs/catalogo.md).

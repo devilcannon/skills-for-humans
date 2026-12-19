@@ -1,0 +1,37 @@
+name: Validate catalog
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || (github.ref == 'refs/heads/main' && github.event.before) || '' }}
+      - name: Verify reproducible output
+        run: |
+          mv dist "$RUNNER_TEMP/first-build"
+          npm run build
+          diff -r "$RUNNER_TEMP/first-build" dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog
+          path: dist/
+          include-hidden-files: true
+          retention-days: 7
