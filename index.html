@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="AI agents have skills. Now humans do too. Atomic human skills distilled from books, practiced daily and improved in community.">
 <meta name="twitter:image" content="https://skills-for-humans.org/assets/og-image.svg">
 <link rel="alternate" hreflang="en" href="https://skills-for-humans.org/">
-<link rel="alternate" hreflang="es" href="https://github.com/devilcannon/skills-for-humans/blob/main/README.es.md">
+<link rel="alternate" hreflang="es" href="https://skills-for-humans.org/es/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,12 +89,12 @@
   code{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:.9em}
   footer{padding:36px 0 48px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="/assets/catalog.css"><script defer src="/assets/catalog.js"></script></head>
 <body>
 <div class="wrap">
   <header>
     <div class="logo"><img src="assets/logo.svg" alt="Skills for Humans logo">Skills for <span>Humans</span></div>
-    <nav>
+    <nav><a href="/es/">Español</a><a href="/en/pilot/">Pilot guide</a>
       <a href="#problem">Problem</a>
       <a href="#how">How it works</a>
       <a href="#catalog">Catalog</a>
@@ -139,13 +139,60 @@
   <section id="catalog">
     <h2>Skills catalog</h2>
     <!-- catalog:start -->
-    <div class="skill-card">
-      <span class="tag">productivity</span><span class="tag">beginner</span>
-      <h3><a href="https://github.com/devilcannon/skills-for-humans/blob/main/skills/en/productivity/habit-stacking/SKILL.md">Habit Stacking</a></h3>
-      <p>Attach a new habit to one you already do every day, so the old habit becomes the trigger for the new one.</p>
-      <p class="meta">5 min/day · 21 days · Source: <em>Atomic Habits</em> — James Clear · <a href="https://github.com/devilcannon/skills-for-humans/blob/main/skills/es/productividad/habit-stacking/SKILL.md">Versión en español</a></p>
-    </div>
-    <!-- catalog:end -->
+
+<a id="locale" href="/es/#catalog">Español</a>
+  <form id="filters" hidden role="search">
+    <label>Search skills<input type="search" name="q" placeholder="Topic, skill or author"></label>
+    <label>Category<select name="category"><option value="">All</option><option value="productivity">Productivity</option><option value="learning">Learning</option><option value="communication">Communication</option></select></label>
+    <label>Difficulty<select name="level"><option value="">All</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></label>
+    <label>Daily time limit<select name="minutes"><option value="">All</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option></select></label>
+    <output id="count" aria-live="polite"></output><button type="reset">Clear filters</button>
+  </form>
+  <p hidden id="empty">No matches. Try a different search or clear the filters.</p>
+  <div id="results"><article class="skill-card" data-search="Habit Stacking Attach a new habit to one you already do every day, so the old habit becomes the trigger for the new one Atomic Habits — James Clear Productivity habit-stacking Encadenar hábitos (Habit Stacking) Encadena un hábito nuevo a uno que ya haces todos los días, para que el hábito viejo sea el disparador del nuevo Hábitos atómicos — James Clear Productivity habit-stacking" data-category="productivity" data-minutes="5" data-level="beginner">
+      <span class="tag">Productivity · Beginner</span>
+      <h3 lang="en"><a href="/en/skills/habit-stacking/">Habit Stacking</a></h3>
+      <p lang="en">Attach a new habit to one you already do every day, so the old habit becomes the trigger for the new one</p>
+      <p class="meta">5 min/day · 21 days · English · <a href="/es/skills/habit-stacking/">Español</a></p>
+      <small lang="en">No reports</small>
+    </article>
+<article class="skill-card" data-search="Recordar sin consultar apuntes Comprueba qué recuerdas después de estudiar un tema respondiendo cinco preguntas antes de consultar los apuntes. Make It Stick — Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel. Ejercicio y registro diseñados para SfH. Learning active-recall" data-category="learning" data-minutes="10" data-level="beginner">
+      <span class="tag">Learning · Beginner</span>
+      <h3 lang="es"><a href="/es/skills/active-recall/">Recordar sin consultar apuntes</a></h3>
+      <p lang="es">Comprueba qué recuerdas después de estudiar un tema respondiendo cinco preguntas antes de consultar los apuntes.</p>
+      <p class="meta">10 min/day · 14 days · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Explicar un concepto con palabras propias Comprueba si entiendes una idea cuando puedes repetir la definición pero te cuesta dar un ejemplo. Ejercicio original de Skills for Humans para el piloto. Learning explain-in-own-words" data-category="learning" data-minutes="10" data-level="beginner">
+      <span class="tag">Learning · Beginner</span>
+      <h3 lang="es"><a href="/es/skills/explain-in-own-words/">Explicar un concepto con palabras propias</a></h3>
+      <p lang="es">Comprueba si entiendes una idea cuando puedes repetir la definición pero te cuesta dar un ejemplo.</p>
+      <p class="meta">10 min/day · 7 days · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Formular una petición concreta Transforma una petición ambigua en una acción verificable cuando necesitas coordinarte con otra persona. Ejercicio original de Skills for Humans para el piloto. Communication concrete-request" data-category="communication" data-minutes="5" data-level="beginner">
+      <span class="tag">Communication · Beginner</span>
+      <h3 lang="es"><a href="/es/skills/concrete-request/">Formular una petición concreta</a></h3>
+      <p lang="es">Transforma una petición ambigua en una acción verificable cuando necesitas coordinarte con otra persona.</p>
+      <p class="meta">5 min/day · 7 days · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Parafrasear para confirmar comprensión Verifica lo que entendiste antes de actuar cuando una conversación admite varias interpretaciones. Ejercicio original de Skills for Humans para el piloto. Communication confirm-understanding" data-category="communication" data-minutes="5" data-level="beginner">
+      <span class="tag">Communication · Beginner</span>
+      <h3 lang="es"><a href="/es/skills/confirm-understanding/">Parafrasear para confirmar comprensión</a></h3>
+      <p lang="es">Verifica lo que entendiste antes de actuar cuando una conversación admite varias interpretaciones.</p>
+      <p class="meta">5 min/day · 7 days · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Definir la siguiente acción Convierte una tarea que llevas posponiendo en una acción que puedas empezar sin volver a planificar. Organízate con eficacia (Getting Things Done) — David Allen. Ejercicio y registro diseñados para SfH. Productivity next-action" data-category="productivity" data-minutes="5" data-level="beginner">
+      <span class="tag">Productivity · Beginner</span>
+      <h3 lang="es"><a href="/es/skills/next-action/">Definir la siguiente acción</a></h3>
+      <p lang="es">Convierte una tarea que llevas posponiendo en una acción que puedas empezar sin volver a planificar.</p>
+      <p class="meta">5 min/day · 7 days · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article></div>
+
+<!-- catalog:end -->
     <p style="margin-top:16px">More skills are coming. Want to distill one from a book that changed you? <a href="https://github.com/devilcannon/skills-for-humans/blob/main/CONTRIBUTING.md">Contribute on GitHub</a>.</p>
   </section>
 

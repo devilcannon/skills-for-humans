@@ -5,6 +5,8 @@
     "node": ">=22"
   },
   "scripts": {
+    "smoke": "node scripts/smoke.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
     "test:browser": "node scripts/browser-check.cjs",
     "ratings": "node scripts/aggregate-reports.mjs",
     "validate": "node scripts/validate.mjs",

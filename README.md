@@ -25,10 +25,14 @@ The book is the *source*; the skill is the distillation. It is not a summary: a 
 
 ## Skills catalog
 
+[Browse catalog](https://skills-for-humans.org/#catalog) · [Pilot guide](https://skills-for-humans.org/en/pilot/)
+
 <!-- catalog:start -->
-| Skill | Category | Time | Duration | Source |
-|---|---|---|---|---|
-| [Habit Stacking](skills/en/productivity/habit-stacking/SKILL.md) | productivity | 5 min/day | 21 days | Atomic Habits — James Clear |
+
+| Skill | Category | Time | Duration | Source | Ratings |
+|---|---|---|---|---|---|
+| [Habit Stacking](skills/en/productivity/habit-stacking/SKILL.md) | productivity | 5 min/day | 21 days | Atomic Habits — James Clear | [![Usefulness](https://skills-for-humans.org/badges/en/habit-stacking.svg)](https://skills-for-humans.org/en/skills/habit-stacking/) |
+
 <!-- catalog:end -->
 
 ## How the community works

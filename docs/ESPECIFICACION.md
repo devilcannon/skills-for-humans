@@ -134,6 +134,9 @@ El repositorio es la *fuente de verdad*; la web es la *capa de experiencia*. El 
 - [x] Categorías iniciales (taxonomía cerrada y corta)
 
 ### Fase 1 — MVP: repo + sitio estático
+
+[Publicación y recuperación](publicacion.md) · [Piloto](piloto.md) · [Organización y métricas](organizacion-piloto.md)
+
 Objetivo: validar que la gente practica y califica, sin construir cuentas ni backend.
 
 - Repositorio público con plantilla, guía de contribución y CI de validación.

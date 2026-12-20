@@ -27,15 +27,19 @@ El libro es la *fuente*; la skill es la destilación. No es un resumen: un resum
 
 ## Catálogo de skills
 
+[Abrir catálogo](https://skills-for-humans.org/es/) · [Guía del piloto](https://skills-for-humans.org/es/piloto/) · [Coordinación](docs/organizacion-piloto.md)
+
 <!-- catalog:start -->
-| Skill | Categoría | Tiempo | Duración | Fuente |
-|---|---|---|---|---|
-| [Recordar sin consultar apuntes](skills/es/aprendizaje/active-recall/SKILL.md) | aprendizaje | 10 min/día | 14 días | Make It Stick — Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel. Ejercicio y registro diseñados para SfH. |
-| [Explicar un concepto con palabras propias](skills/es/aprendizaje/explain-in-own-words/SKILL.md) | aprendizaje | 10 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. |
-| [Formular una petición concreta](skills/es/comunicacion/concrete-request/SKILL.md) | comunicación | 5 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. |
-| [Parafrasear para confirmar comprensión](skills/es/comunicacion/confirm-understanding/SKILL.md) | comunicación | 5 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. |
-| [Encadenar hábitos (Habit Stacking)](skills/es/productividad/habit-stacking/SKILL.md) | productividad | 5 min/día | 21 días | Hábitos atómicos — James Clear |
-| [Definir la siguiente acción](skills/es/productividad/next-action/SKILL.md) | productividad | 5 min/día | 7 días | Organízate con eficacia (Getting Things Done) — David Allen. Ejercicio y registro diseñados para SfH. |
+
+| Skill | Categoría | Tiempo | Duración | Fuente | Valoraciones |
+|---|---|---|---|---|---|
+| [Recordar sin consultar apuntes](skills/es/aprendizaje/active-recall/SKILL.md) | aprendizaje | 10 min/día | 14 días | Make It Stick — Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel. Ejercicio y registro diseñados para SfH. | [![Utilidad](https://skills-for-humans.org/badges/es/active-recall.svg)](https://skills-for-humans.org/es/skills/active-recall/) |
+| [Explicar un concepto con palabras propias](skills/es/aprendizaje/explain-in-own-words/SKILL.md) | aprendizaje | 10 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. | [![Utilidad](https://skills-for-humans.org/badges/es/explain-in-own-words.svg)](https://skills-for-humans.org/es/skills/explain-in-own-words/) |
+| [Formular una petición concreta](skills/es/comunicacion/concrete-request/SKILL.md) | comunicación | 5 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. | [![Utilidad](https://skills-for-humans.org/badges/es/concrete-request.svg)](https://skills-for-humans.org/es/skills/concrete-request/) |
+| [Parafrasear para confirmar comprensión](skills/es/comunicacion/confirm-understanding/SKILL.md) | comunicación | 5 min/día | 7 días | Ejercicio original de Skills for Humans para el piloto. | [![Utilidad](https://skills-for-humans.org/badges/es/confirm-understanding.svg)](https://skills-for-humans.org/es/skills/confirm-understanding/) |
+| [Encadenar hábitos (Habit Stacking)](skills/es/productividad/habit-stacking/SKILL.md) | productividad | 5 min/día | 21 días | Hábitos atómicos — James Clear | [![Utilidad](https://skills-for-humans.org/badges/es/habit-stacking.svg)](https://skills-for-humans.org/es/skills/habit-stacking/) |
+| [Definir la siguiente acción](skills/es/productividad/next-action/SKILL.md) | productividad | 5 min/día | 7 días | Organízate con eficacia (Getting Things Done) — David Allen. Ejercicio y registro diseñados para SfH. | [![Utilidad](https://skills-for-humans.org/badges/es/next-action.svg)](https://skills-for-humans.org/es/skills/next-action/) |
+
 <!-- catalog:end -->
 
 ## Cómo funciona la comunidad

@@ -17,4 +17,4 @@ Cada aspecto conserva su propia media simple y ponderada. El peso es el menor en
 
 El contador de completados refleja el estado declarado por quien practica. La comprobación del umbral del 80 % del piloto requiere conciliar los registros del piloto. La ponderación puede ocultar abandonos tempranos. Consulta también la media simple antes de proponer cambios.
 
-La actualización automática por eventos de GitHub, las insignias de README y el despliegue corresponden a la semana 4. Las pruebas sintéticas nunca alimentan la copia publicada.
+El flujo Publish catalog actualiza los resultados por eventos, a diario y bajo demanda. Las insignias muestran utilidad ponderada y tamaño de muestra. La ficha conserva los cinco aspectos. Las pruebas sintéticas nunca alimentan la copia publicada.

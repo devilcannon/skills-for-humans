@@ -1,0 +1,15 @@
+# Restrict the branch-based fallback to public web assets.
+exclude:
+  - data
+  - docs
+  - node_modules
+  - scripts
+  - skills
+  - templates
+  - tests
+  - package.json
+  - package-lock.json
+  - README.md
+  - README.es.md
+  - CONTRIBUTING.md
+  - CONTRIBUTING.es.md

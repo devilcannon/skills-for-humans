@@ -1,3 +1,4 @@
+import { launchPages, badge } from './launch.mjs'
 import { listing, scores } from './views.mjs'
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs'
 import { dirname } from 'node:path'
@@ -19,36 +20,38 @@ const minutes = s => s.daily_minutes + (s.language === 'es' ? ' min/día' : ' mi
 const block = (source, content) => {
   const markers = /<!-- catalog:start -->[\s\S]*?<!-- catalog:end -->/
   if (!markers.test(source)) throw Error('Missing catalog markers')
-  return source.replace(markers, () => '<!-- catalog:start -->\n' + content + '\n<!-- catalog:end -->')
+  return source.replace(markers, () => '<!-- catalog:start -->\n\n' + content + '\n\n<!-- catalog:end -->')
 }
 
 for (const lang of ['es', 'en']) {
   const file = lang === 'es' ? 'README.es.md' : 'README.md'
-  const header = lang === 'es' ? '| Skill | Categoría | Tiempo | Duración | Fuente |' : '| Skill | Category | Time | Duration | Source |'
+  const header = lang === 'es' ? '| Skill | Categoría | Tiempo | Duración | Fuente | Valoraciones |' : '| Skill | Category | Time | Duration | Source | Ratings |'
   const rows = skills.filter(s => s.language === lang).map(s =>
-    '| [' + cell(s.title) + '](' + s.path + ') | ' + label(s) + ' | ' + minutes(s) + ' | ' + days(s) + ' | ' + cell(s.source) + ' |')
+    '| [' + cell(s.title) + '](' + s.path + ') | ' + label(s) + ' | ' + minutes(s) + ' | ' + days(s) + ' | ' + cell(s.source) + ' | [![' + (lang === 'es' ? 'Utilidad' : 'Usefulness') + '](' + origin + '/badges/' + lang + '/' + s.name + '.svg)](' + origin + s.url + ') |')
   const source = read(file)
-  const update = block(source, [header, '|---|---|---|---|---|', ...rows].join('\n'))
+  const update = block(source, [header, '|---|---|---|---|---|---|', ...rows].join('\n'))
   if (source !== update) {
     if (!process.argv.includes('--write')) throw Error(file + ' is stale. Run npm run catalog')
     writeFileSync(file, update)
   }
 }
 
-const page = read('index.html')
+const page = read('templates/home.html')
 const style = page.match(/<style>([\s\S]*?)<\/style>/)[1]
 const out = (path, content) => {
   mkdirSync(dirname('dist/' + path), { recursive: true })
-  writeFileSync('dist/' + path, content)
+  writeFileSync('dist/' + path, path.endsWith('.html') ? content.replace(/[ \t]+$/gm, '') : content)
 }
 rmSync('dist', { recursive: true, force: true })
 cpSync('assets', 'dist/assets', { recursive: true })
 for (const file of ['CNAME', 'robots.txt', 'LICENSE']) out(file, read(file))
 out('.nojekyll', '')
 out('catalog.json', JSON.stringify(skills.map(({ body, ...meta }) => meta), null, 2) + '\n')
+launchPages(out,read,style,origin)
 const snapshot = JSON.parse(read('data/ratings.json'))
 out('ratings.json', JSON.stringify(snapshot, null, 2) + '\n')
 for (const s of skills) {
+  out('badges/' + s.language + '/' + s.name + '.svg', badge(s,snapshot))
   const es = s.language === 'es'
   const alt = skills.find(t => t.name === s.name && t.language !== s.language)
   const switcher = alt ? '<a hreflang="' + alt.language + '" href="' + alt.url + '">' + (es ? 'English' : 'Español') + '</a>' : ''
@@ -74,6 +77,7 @@ aside{margin:28px 0}header{gap:16px;flex-wrap:wrap}img{max-width:100%}</style>
 <p>${esc(s.indicator)}</p><p>${esc(s.completion)}</p></aside>
 ${scores(s,snapshot,true)}
 <p>${es ? 'Fuente' : 'Source'} · ${esc(s.source)}</p>
+<p><a href="${es ? '/es/piloto/' : '/en/pilot/'}">${es ? 'Guía del piloto' : 'Pilot guide'}</a></p>
 <p><code>${id}</code> · v${s.version}</p>
 <a class="btn btn-primary" href="${repo}/issues/new?${esc(query.toString())}">${es ? 'Informar de mi práctica' : 'Report my practice'}</a>
 <p class="meta">${es ? 'El informe será público en GitHub. Omite datos personales.' : 'Reports are public on GitHub. Omit personal details.'}</p>
@@ -85,7 +89,7 @@ const tools = '<link rel="stylesheet" href="/assets/catalog.css"><script defer s
 out('index.html', block(page, listing(skills,snapshot,false))
   .replace('</head>', tools + '</head>')
   .replace(repo + '/blob/main/README.es.md', origin + '/es/')
-  .replace('<nav>', '<nav><a href="/es/">Español</a>'))
+  .replace('<nav>', '<nav><a href="/es/">Español</a><a href="/en/pilot/">Pilot guide</a>'))
 out('es/index.html', `<!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catálogo · Skills for Humans</title>
@@ -94,10 +98,10 @@ out('es/index.html', `<!doctype html><html lang="es"><head>
 </head><body><div class="wrap">
 <header><a class="logo" href="/es/"><img src="/assets/logo.svg" alt="">Skills for Humans</a><a href="${repo}">GitHub</a></header>
 <main><section id="catalog"><h1>Catálogo de habilidades</h1>
-<p>Elige una habilidad para practicar y aprende a medir tu progreso.</p>
+<p>Elige una habilidad para practicar y aprende a medir tu progreso. <a href="/es/piloto/">Guía del piloto</a></p>
 ${listing(skills,snapshot,true)}</section></main>
 <footer><a href="${repo}/blob/main/CONTRIBUTING.es.md">Contribuir</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></footer>
 </div></body></html>`)
 out('sitemap.xml', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  ['/', '/es/', ...skills.map(s => s.url)].map(url => '  <url><loc>' + origin + url + '</loc></url>').join('\n') + '\n</urlset>\n')
+  ['/', '/es/', '/es/piloto/', '/en/pilot/', ...skills.map(s => s.url)].map(url => '  <url><loc>' + origin + url + '</loc></url>').join('\n') + '\n</urlset>\n')
 console.log('dist: ' + new Set(skills.map(s => s.name)).size + ' skills, ' + skills.length + ' editions')

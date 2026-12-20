@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-20T17:23:59.932Z",
+  "ratings": {
+    "en/habit-stacking/1.1.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/active-recall/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/explain-in-own-words/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/concrete-request/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/confirm-understanding/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/habit-stacking/1.1.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/next-action/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "es/habit-stacking/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    },
+    "en/habit-stacking/1.0.0": {
+      "count": 0,
+      "completed": 0,
+      "unknown": 0,
+      "weighted": null,
+      "simple": null
+    }
+  }
+}

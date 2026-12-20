@@ -1,6 +1,6 @@
 # Generar y comprobar el catálogo
 
-La fuente editorial es cada SKILL.md bajo skills/. El generador de Node.js usa el lector de la semana 1 y markdown-it con HTML incrustado desactivado. No requiere servidor de aplicaciones. La portada de la raíz conserva su contenido de respaldo mientras Pages publique desde main. El sitio generado sustituye el bloque de tarjetas al compilar.
+La fuente editorial es cada SKILL.md bajo skills/. El generador de Node.js usa el lector de la semana 1 y markdown-it con HTML incrustado desactivado. No requiere servidor de aplicaciones. La portada se genera desde templates/home.html. La raíz conserva una copia para Pages desde main. El sitio generado sustituye el bloque de tarjetas al compilar.
 
 ## Desarrollo
 
@@ -20,7 +20,7 @@ La fuente editorial es cada SKILL.md bajo skills/. El generador de Node.js usa e
 
 ## Integración continua
 
-[Validate catalog](../.github/workflows/validate.yml) usa permisos de lectura, valida los enlaces locales Markdown, las secciones y metadatos, ejecuta pruebas, comprueba los README, compara dos compilaciones y conserva el sitio durante siete días. Los PR comparan con su base y los pushes a main con el commit anterior. Los pushes a otras ramas ejecutan las comprobaciones independientes de la base. El despliegue se reserva para la semana 4.
+[Validate catalog](../.github/workflows/validate.yml) usa permisos de lectura, valida los enlaces locales Markdown, las secciones y metadatos, ejecuta pruebas, comprueba los README, compara dos compilaciones y conserva el sitio durante siete días. Los PR comparan con su base y los pushes a main con el commit anterior. Los pushes a otras ramas ejecutan las comprobaciones independientes de la base. Consulta el [procedimiento de publicación](publicacion.md).
 
 ## Prueba de los reportes
 

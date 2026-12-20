@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills for Humans (SfH) — Human knowledge, versioned like software</title>
+<meta name="description" content="Skills for Humans (SfH) distills books and experience into atomic, practicable human skills: triggers, procedures, daily practice and progress signals, versioned and improved in community, just like software.">
+<meta name="keywords" content="human skills, skills for humans, SfH, atomic habits, habit stacking, deliberate practice, open source, versioned knowledge, self-improvement, learning">
+<meta name="author" content="Skills for Humans contributors">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://skills-for-humans.org/">
+<meta name="theme-color" content="#0d1117">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skills for Humans">
+<meta property="og:title" content="Skills for Humans (SfH) — Human knowledge, versioned like software">
+<meta property="og:description" content="AI agents have skills. Now humans do too. Atomic human skills distilled from books: triggers, procedures, daily practice and progress signals, improved in community.">
+<meta property="og:url" content="https://skills-for-humans.org/">
+<meta property="og:image" content="https://skills-for-humans.org/assets/og-image.svg">
+<meta property="og:image:alt" content="Skills for Humans logo: a head profile with a skill graph inside">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skills for Humans (SfH) — Human knowledge, versioned like software">
+<meta name="twitter:description" content="AI agents have skills. Now humans do too. Atomic human skills distilled from books, practiced daily and improved in community.">
+<meta name="twitter:image" content="https://skills-for-humans.org/assets/og-image.svg">
+<link rel="alternate" hreflang="en" href="https://skills-for-humans.org/">
+<link rel="alternate" hreflang="es" href="https://github.com/devilcannon/skills-for-humans/blob/main/README.es.md">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Skills for Humans",
+  "alternateName": "SfH",
+  "url": "https://skills-for-humans.org/",
+  "description": "Human knowledge should be versioned, practiced, and improved in community, just like software.",
+  "inLanguage": ["en", "es"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Skills for Humans",
+    "url": "https://skills-for-humans.org/",
+    "logo": "https://skills-for-humans.org/assets/logo.svg",
+    "sameAs": ["https://github.com/devilcannon/skills-for-humans"]
+  }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+<link rel="apple-touch-icon" href="assets/logo.svg">
+<style>
+  :root{
+    --bg:#0d1117; --surface:#161b22; --border:#30363d;
+    --text:#e6edf3; --muted:#9da7b3; --accent:#3fb950; --accent2:#58a6ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{padding:20px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
+  .logo img{width:36px;height:36px;border-radius:8px}
+  .logo span{color:var(--accent)}
+  nav a{margin-left:20px;color:var(--muted);font-size:.95rem}
+  .hero{padding:80px 0 56px;text-align:center}
+  .hero h1{font-size:2.8rem;line-height:1.15;margin-bottom:20px}
+  .hero h1 span{color:var(--accent)}
+  .manifesto{font-size:1.25rem;color:var(--muted);font-style:italic;max-width:640px;margin:0 auto 36px}
+  .btn{display:inline-block;padding:12px 26px;border-radius:8px;font-weight:600;margin:4px}
+  .btn-primary{background:var(--accent);color:#0d1117}
+  .btn-primary:hover{text-decoration:none;filter:brightness(1.1)}
+  .btn-ghost{border:1px solid var(--border);color:var(--text)}
+  section{padding:48px 0;border-top:1px solid var(--border)}
+  h2{font-size:1.7rem;margin-bottom:16px}
+  p{color:var(--muted);margin-bottom:14px}
+  p strong, li strong{color:var(--text)}
+  ul{color:var(--muted);padding-left:22px;margin-bottom:14px}
+  li{margin-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+  .card h3{margin-bottom:8px;font-size:1.05rem}
+  .card p{font-size:.95rem;margin:0}
+  .skill-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin-top:20px;color:var(--text)}
+  .skill-card:hover{border-color:var(--accent);text-decoration:none}
+  .skill-card h3{font-size:1.25rem;margin-bottom:6px}
+  .meta{color:var(--muted);font-size:.9rem;margin-top:10px}
+  .tag{display:inline-block;background:rgba(63,185,80,.15);color:var(--accent);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-right:6px}
+  code{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:.9em}
+  footer{padding:36px 0 48px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><img src="assets/logo.svg" alt="Skills for Humans logo">Skills for <span>Humans</span></div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#how">How it works</a>
+      <a href="#catalog">Catalog</a>
+      <a href="https://github.com/devilcannon/skills-for-humans">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>AI agents have skills.<br><span>Now humans do too.</span></h1>
+    <p class="manifesto">"Human knowledge should be versioned, practiced, and improved in community, just like software."</p>
+    <a class="btn btn-primary" href="#catalog">Browse skills</a>
+    <a class="btn btn-ghost" href="https://github.com/devilcannon/skills-for-humans">View on GitHub</a>
+  </div>
+
+  <section id="problem">
+    <h2>The problem with books</h2>
+    <p>Humans learn skills through many methods; one of them is books. But a book delivers <strong>declarative</strong> knowledge — what to do and why — not <strong>procedural</strong> knowledge: how to execute it, when to apply it, and how to tell if you're doing it right.</p>
+    <p>The typical result: hundreds of pages read, and a single sentence that sticks as the lesson. No execution plan, no feedback, no idea whether you're improving. The book gets discarded, another one gets bought, and the cycle repeats.</p>
+  </section>
+
+  <section id="how">
+    <h2>A middle ground</h2>
+    <p>An AI skill is a reusable package of instructions an agent loads exactly when the task needs it. A <strong>human skill</strong> takes that structure and adds the three things a human needs and an agent doesn't:</p>
+    <div class="grid">
+      <div class="card"><h3>🎯 Triggers</h3><p>Knowing <em>when</em> to apply it — observable situations, not vague intentions.</p></div>
+      <div class="card"><h3>🔁 Practice</h3><p>A daily exercise with progression, and an explicit cost: minutes per day, days to install.</p></div>
+      <div class="card"><h3>📈 Feedback</h3><p>Progress signals in both directions — how to tell you're doing well, and how to tell you're not.</p></div>
+    </div>
+    <p style="margin-top:20px">The book is the <em>source</em>; the skill is the distillation. It is not a summary: a summary compresses content, a skill turns it into an execution system.</p>
+  </section>
+
+  <section>
+    <h2>Improved like software</h2>
+    <ul>
+      <li><strong>Versioned.</strong> Every skill has a version. Always use the latest; if something older was better, open a PR to bring it back — or fork your own variant.</li>
+      <li><strong>Rated by practice.</strong> Whoever practices a skill rates it with stars per aspect — clarity, ease of practice, usefulness, progress signals, real time — like rating an Airbnb stay. Aspect ratings are a diagnosis: they say exactly which section needs fixing.</li>
+      <li><strong>Any language.</strong> The structure is universal; content is translated by folder. Any human can help improve it.</li>
+      <li><strong>Atomic.</strong> One ability per skill. A book can yield many skills; the book is the source, not the unit.</li>
+    </ul>
+  </section>
+
+  <section id="catalog">
+    <h2>Skills catalog</h2>
+    <!-- catalog:start -->
+    <div class="skill-card">
+      <span class="tag">productivity</span><span class="tag">beginner</span>
+      <h3><a href="https://github.com/devilcannon/skills-for-humans/blob/main/skills/en/productivity/habit-stacking/SKILL.md">Habit Stacking</a></h3>
+      <p>Attach a new habit to one you already do every day, so the old habit becomes the trigger for the new one.</p>
+      <p class="meta">5 min/day · 21 days · Source: <em>Atomic Habits</em> — James Clear · <a href="https://github.com/devilcannon/skills-for-humans/blob/main/skills/es/productividad/habit-stacking/SKILL.md">Versión en español</a></p>
+    </div>
+    <!-- catalog:end -->
+    <p style="margin-top:16px">More skills are coming. Want to distill one from a book that changed you? <a href="https://github.com/devilcannon/skills-for-humans/blob/main/CONTRIBUTING.md">Contribute on GitHub</a>.</p>
+  </section>
+
+  <footer>
+    Skills for Humans (SfH) · Content under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://github.com/devilcannon/skills-for-humans">github.com/devilcannon/skills-for-humans</a>
+  </footer>
+</div>
+</body>
+</html>

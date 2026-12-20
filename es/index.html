@@ -1,0 +1,102 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catálogo · Skills for Humans</title>
+<link rel="canonical" href="https://skills-for-humans.org/es/"><link rel="alternate" hreflang="en" href="https://skills-for-humans.org/">
+<link rel="icon" href="/assets/logo.svg"><style>
+  :root{
+    --bg:#0d1117; --surface:#161b22; --border:#30363d;
+    --text:#e6edf3; --muted:#9da7b3; --accent:#3fb950; --accent2:#58a6ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{padding:20px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
+  .logo img{width:36px;height:36px;border-radius:8px}
+  .logo span{color:var(--accent)}
+  nav a{margin-left:20px;color:var(--muted);font-size:.95rem}
+  .hero{padding:80px 0 56px;text-align:center}
+  .hero h1{font-size:2.8rem;line-height:1.15;margin-bottom:20px}
+  .hero h1 span{color:var(--accent)}
+  .manifesto{font-size:1.25rem;color:var(--muted);font-style:italic;max-width:640px;margin:0 auto 36px}
+  .btn{display:inline-block;padding:12px 26px;border-radius:8px;font-weight:600;margin:4px}
+  .btn-primary{background:var(--accent);color:#0d1117}
+  .btn-primary:hover{text-decoration:none;filter:brightness(1.1)}
+  .btn-ghost{border:1px solid var(--border);color:var(--text)}
+  section{padding:48px 0;border-top:1px solid var(--border)}
+  h2{font-size:1.7rem;margin-bottom:16px}
+  p{color:var(--muted);margin-bottom:14px}
+  p strong, li strong{color:var(--text)}
+  ul{color:var(--muted);padding-left:22px;margin-bottom:14px}
+  li{margin-bottom:8px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+  .card h3{margin-bottom:8px;font-size:1.05rem}
+  .card p{font-size:.95rem;margin:0}
+  .skill-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;margin-top:20px;color:var(--text)}
+  .skill-card:hover{border-color:var(--accent);text-decoration:none}
+  .skill-card h3{font-size:1.25rem;margin-bottom:6px}
+  .meta{color:var(--muted);font-size:.9rem;margin-top:10px}
+  .tag{display:inline-block;background:rgba(63,185,80,.15);color:var(--accent);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-right:6px}
+  code{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:.9em}
+  footer{padding:36px 0 48px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;text-align:center}
+</style><link rel="stylesheet" href="/assets/catalog.css"><script defer src="/assets/catalog.js"></script>
+</head><body><div class="wrap">
+<header><a class="logo" href="/es/"><img src="/assets/logo.svg" alt="">Skills for Humans</a><a href="https://github.com/devilcannon/skills-for-humans">GitHub</a></header>
+<main><section id="catalog"><h1>Catálogo de habilidades</h1>
+<p>Elige una habilidad para practicar y aprende a medir tu progreso. <a href="/es/piloto/">Guía del piloto</a></p>
+<a id="locale" href="/#catalog">English</a>
+  <form id="filters" hidden role="search">
+    <label>Buscar habilidades<input type="search" name="q" placeholder="Tema, habilidad o autor"></label>
+    <label>Categoría<select name="category"><option value="">Todas las opciones</option><option value="productivity">Productividad</option><option value="learning">Aprendizaje</option><option value="communication">Comunicación</option></select></label>
+    <label>Dificultad<select name="level"><option value="">Todas las opciones</option><option value="beginner">Principiante</option><option value="intermediate">Intermedio</option><option value="advanced">Avanzado</option></select></label>
+    <label>Tiempo máximo diario<select name="minutes"><option value="">Todas las opciones</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option></select></label>
+    <output id="count" aria-live="polite"></output><button type="reset">Limpiar filtros</button>
+  </form>
+  <p hidden id="empty">Sin coincidencias. Prueba otra búsqueda o limpia los filtros.</p>
+  <div id="results"><article class="skill-card" data-search="Recordar sin consultar apuntes Comprueba qué recuerdas después de estudiar un tema respondiendo cinco preguntas antes de consultar los apuntes. Make It Stick — Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel. Ejercicio y registro diseñados para SfH. Aprendizaje active-recall" data-category="learning" data-minutes="10" data-level="beginner">
+      <span class="tag">Aprendizaje · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/active-recall/">Recordar sin consultar apuntes</a></h3>
+      <p lang="es">Comprueba qué recuerdas después de estudiar un tema respondiendo cinco preguntas antes de consultar los apuntes.</p>
+      <p class="meta">10 min/día · 14 días · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Explicar un concepto con palabras propias Comprueba si entiendes una idea cuando puedes repetir la definición pero te cuesta dar un ejemplo. Ejercicio original de Skills for Humans para el piloto. Aprendizaje explain-in-own-words" data-category="learning" data-minutes="10" data-level="beginner">
+      <span class="tag">Aprendizaje · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/explain-in-own-words/">Explicar un concepto con palabras propias</a></h3>
+      <p lang="es">Comprueba si entiendes una idea cuando puedes repetir la definición pero te cuesta dar un ejemplo.</p>
+      <p class="meta">10 min/día · 7 días · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Formular una petición concreta Transforma una petición ambigua en una acción verificable cuando necesitas coordinarte con otra persona. Ejercicio original de Skills for Humans para el piloto. Comunicación concrete-request" data-category="communication" data-minutes="5" data-level="beginner">
+      <span class="tag">Comunicación · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/concrete-request/">Formular una petición concreta</a></h3>
+      <p lang="es">Transforma una petición ambigua en una acción verificable cuando necesitas coordinarte con otra persona.</p>
+      <p class="meta">5 min/día · 7 días · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Parafrasear para confirmar comprensión Verifica lo que entendiste antes de actuar cuando una conversación admite varias interpretaciones. Ejercicio original de Skills for Humans para el piloto. Comunicación confirm-understanding" data-category="communication" data-minutes="5" data-level="beginner">
+      <span class="tag">Comunicación · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/confirm-understanding/">Parafrasear para confirmar comprensión</a></h3>
+      <p lang="es">Verifica lo que entendiste antes de actuar cuando una conversación admite varias interpretaciones.</p>
+      <p class="meta">5 min/día · 7 días · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Encadenar hábitos (Habit Stacking) Encadena un hábito nuevo a uno que ya haces todos los días, para que el hábito viejo sea el disparador del nuevo Hábitos atómicos — James Clear Productividad habit-stacking Habit Stacking Attach a new habit to one you already do every day, so the old habit becomes the trigger for the new one Atomic Habits — James Clear Productividad habit-stacking" data-category="productivity" data-minutes="5" data-level="beginner">
+      <span class="tag">Productividad · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/habit-stacking/">Encadenar hábitos (Habit Stacking)</a></h3>
+      <p lang="es">Encadena un hábito nuevo a uno que ya haces todos los días, para que el hábito viejo sea el disparador del nuevo</p>
+      <p class="meta">5 min/día · 21 días · Español · <a href="/en/skills/habit-stacking/">English</a></p>
+      <small lang="es">Sin reportes</small>
+    </article>
+<article class="skill-card" data-search="Definir la siguiente acción Convierte una tarea que llevas posponiendo en una acción que puedas empezar sin volver a planificar. Organízate con eficacia (Getting Things Done) — David Allen. Ejercicio y registro diseñados para SfH. Productividad next-action" data-category="productivity" data-minutes="5" data-level="beginner">
+      <span class="tag">Productividad · Principiante</span>
+      <h3 lang="es"><a href="/es/skills/next-action/">Definir la siguiente acción</a></h3>
+      <p lang="es">Convierte una tarea que llevas posponiendo en una acción que puedas empezar sin volver a planificar.</p>
+      <p class="meta">5 min/día · 7 días · Español</p>
+      <small lang="es">Sin reportes</small>
+    </article></div></section></main>
+<footer><a href="https://github.com/devilcannon/skills-for-humans/blob/main/CONTRIBUTING.es.md">Contribuir</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></footer>
+</div></body></html>

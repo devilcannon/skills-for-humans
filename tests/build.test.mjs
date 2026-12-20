@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os'
 test('build rejects stale README and regenerates navigable, escaped skill pages', t => {
   const cwd = mkdtempSync(join(tmpdir(), 'sfh-'))
   t.after(() => rmSync(cwd, { recursive:true, force:true }))
-  for (const item of ['README.md','README.es.md','assets','skills','index.html','CNAME','robots.txt','LICENSE','schemas','data']) {
+  for (const item of ['README.md','README.es.md','assets','skills','templates','docs','CNAME','robots.txt','LICENSE','schemas','data']) {
     cpSync(item,join(cwd,item),{recursive:true})
   }
   const run = (...args) => spawnSync(process.execPath,[resolve('scripts/build-catalog.mjs'), ...args],{cwd,encoding:'utf8'})
