@@ -23,6 +23,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      digest: ${{ steps.ratings.outputs.digest }}
     permissions:
       contents: read
       issues: read
@@ -70,6 +72,24 @@ jobs:
           path: dist/
           include-hidden-files: true
           retention-days: 30
+      - name: Wait for the branch publisher before deploying the fresh ratings
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: head } = await github.rest.repos.getCommit({...context.repo, ref: 'main'})
+            for (let attempt = 0; attempt < 48; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunsForRepo({
+                ...context.repo, head_sha: head.sha, per_page: 100
+              })
+              const branch = data.workflow_runs.filter(run => run.name === 'pages-build-deployment')
+              if (branch.length && branch.every(run => run.status === 'completed')) return
+              if (!branch.length && attempt >= 6) return
+              await new Promise(resolve => setTimeout(resolve, 10000))
+            }
+            core.setFailed('Branch publisher still active. Retry after it finishes.')
+      - name: Remember the exact ratings snapshot
+        id: ratings
+        run: echo "digest=$(sha256sum dist/ratings.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -87,3 +107,15 @@ jobs:
       - name: Publish verified artifact
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify live ratings against the published artifact
+        env:
+          EXPECTED: ${{ needs.build.outputs.digest }}
+        run: |
+          for attempt in {1..15}; do
+            if curl -fsS --max-time 10 "https://skills-for-humans.org/ratings.json?check=$GITHUB_RUN_ID-$attempt" -o live.json &&
+               echo "$EXPECTED  live.json" | sha256sum --check; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
