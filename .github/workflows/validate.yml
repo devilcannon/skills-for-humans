@@ -25,6 +25,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || (github.ref == 'refs/heads/main' && github.event.before) || '' }}
       - run: npm run test:browser
+      - run: npm run test:pilot
       - name: Verify reproducible output
         run: |
           mv dist "$RUNNER_TEMP/first-build"

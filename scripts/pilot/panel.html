@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coordinación del piloto · Skills for Humans</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#142f32;font:16px/1.5 system-ui,sans-serif}
+header{background:#113839;color:white}main,header>div{max-width:1140px;margin:auto;padding:24px}
+header>div,.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,4vw,34px);letter-spacing:-1px}
+h2{font-size:21px}h3{font-size:17px}header small{color:#9ee7c8;letter-spacing:2px;font-weight:700}
+section,details{padding:20px;margin:16px 0;background:white;border:1px solid #d6e2de;border-radius:14px}
+summary{font-weight:700;cursor:pointer}details>div{margin-top:15px}
+button,.action,input,select{font:inherit;border-radius:8px;padding:9px 12px;border:1px solid #a5bbb5;min-height:44px;max-width:100%;min-width:0;background:white;color:#153638}
+button,.action{cursor:pointer;font-weight:650}button:hover,.action:hover{border-color:#098960;background:#defff0;color:#113839}
+.primary{background:#12624e;color:white;border-color:#12624e}header .primary{background:#a9f1ce;color:#143b39}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+label:has(input[type=checkbox]){flex-direction:row;align-items:center}input[type=checkbox]{width:18px;min-height:18px}
+.grid,#metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,192px),1fr));gap:14px;margin-bottom:16px}
+#metrics{grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}
+#metrics div{border-radius:12px;background:#e0eee9;padding:14px;font-size:14px}
+#metrics b{display:block;font-size:27px;line-height:1.3}
+.note,#status{font-size:14px;color:#435f60}#status{background:#fff3cb;padding:10px 16px;border-radius:8px}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #dce6e1;padding:14px 0}
+.row>span{flex:1 1 220px;overflow-wrap:anywhere}.due{color:#9a420a;font-weight:700}
+.danger{color:#962e25}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #edac32}
+[hidden]{display:none!important}#editor{border:2px solid #33836d}#issue{width:140px}
+@media(max-width:500px){main,header>div{padding:14px}section,details{padding:15px}.row>span{flex-basis:100%}}
+</style></head>
+<body><header><div><div><small>SKILLS FOR HUMANS · SEMANA 5</small><h1>Coordinación del piloto</h1></div>
+<div class="bar"><button id="open">Abrir registro</button><input type="file" id="file" accept=".json" hidden>
+<button class="primary" id="save">Guardar registro</button></div></div></header>
+<main>
+<p id="status" role="status">Sin datos cargados. Abre tu archivo privado o configura una cohorte nueva.</p>
+<p class="note">Este panel funciona sin conexión. Guarda los cambios en un JSON privado antes de cerrar. El archivo no está cifrado. No lo subas a GitHub ni lo compartas con participantes.</p>
+<details id="setup" open><summary>Preparación y convocatoria</summary><div>
+<form id="settings"><div class="grid"><label>Día 1 del grupo<input type="date" id="start" required></label>
+<label>Personas invitadas, meta 30<input type="number" min="0" max="9999" id="invited" value="0" required></label></div>
+<button>Aplicar configuración</button></form>
+<h3 style="margin-top:18px">Prueba con tres lectores externos</h3>
+<p class="note">Buscar una habilidad, identificar su versión, explicar la medida y localizar el formulario sin enviarlo. Repite las pruebas que requieran ayuda.</p>
+<div id="readers"></div><b id="readiness"></b></div></details>
+<section><div class="bar"><h2>Grupo principal</h2><button id="export">Descargar totales</button></div>
+<div id="metrics"></div><p id="detail"></p><div id="distribution" class="note"></div></section>
+<section><div class="bar"><h2>Registro y próximos controles</h2><button class="primary" id="add">Registrar participante</button></div>
+<p class="note">Se muestran primero los controles pendientes. El seguimiento es manual y privado. Las fechas posteriores al día 1 forman un grupo aparte.</p>
+<div id="list"></div></section>
+<section id="editor" hidden><form id="person">
+<h2 id="title"></h2><p class="note">No escribas nombres, contactos o conversaciones. Mantén la correspondencia de códigos en otro archivo privado.</p>
+<div class="grid"><label>Consentimiento confirmado el<input type="date" id="consent" required></label>
+<label>Fecha de inicio<input type="date" id="date" required></label>
+<label>Habilidad e idioma<select id="skill"></select></label></div>
+<p id="measure"></p>
+<div class="grid"><label>Estado<select id="state"></select></label>
+<label>Días practicados<input id="days" type="number" min="0" required></label>
+<label>Medida inicial<input id="baseline" maxlength="40" placeholder="Ej. 2/5"></label>
+<label>Medida final<input id="final" maxlength="40" placeholder="Ej. 4/5"></label>
+<label>Principal obstáculo<select id="block"></select></label>
+<label>N.º de issue verificado y autorizado, opcional<input type="number" id="issue" min="1"></label></div>
+<div id="checks" class="bar"></div>
+<p class="note">Pendiente indica inscripción sin primer ejercicio. Usa Cierre solo si confirmó el fin del periodo. Marca Sin respuesta tras el último intento de contacto. Para retirar el consentimiento elimina el registro.</p>
+<p id="problem" role="alert" class="danger"></p>
+<div class="bar"><button class="primary">Aplicar al registro</button><button type="button" id="cancel">Cancelar</button><button type="button" id="remove" class="danger">Eliminar registro</button></div>
+</form></section>
+</main><script>
+'use strict'
+/* application */
+</script></body></html>

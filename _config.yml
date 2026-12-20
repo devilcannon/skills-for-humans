@@ -1,5 +1,6 @@
 # Restrict the branch-based fallback to public web assets.
 exclude:
+  - pilot-local
   - data
   - docs
   - node_modules

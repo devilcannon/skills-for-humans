@@ -27,7 +27,7 @@ El libro es la *fuente*; la skill es la destilación. No es un resumen: un resum
 
 ## Catálogo de skills
 
-[Abrir catálogo](https://skills-for-humans.org/es/) · [Guía del piloto](https://skills-for-humans.org/es/piloto/) · [Coordinación](docs/organizacion-piloto.md)
+[Abrir catálogo](https://skills-for-humans.org/es/) · [Guía del piloto](https://skills-for-humans.org/es/piloto/) · [Coordinación](docs/organizacion-piloto.md) · [Seguimiento del piloto](docs/semana-5.md)
 
 <!-- catalog:start -->
 
