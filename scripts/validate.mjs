@@ -6,7 +6,7 @@ const entries = catalog()
 if (!entries.length) throw Error('Empty catalog')
 checkCatalog(entries)
 checkBase(entries, process.env.BASE_SHA)
-for (const file of ['docs/semana-5.md','docs/organizacion-piloto.md','docs/convocatoria.md','README.md', 'README.es.md', 'CONTRIBUTING.md', 'CONTRIBUTING.es.md', ...entries.map(s => s.path)]) {
+for (const file of ['docs/semana-6.md','docs/semana-5.md','docs/organizacion-piloto.md','docs/convocatoria.md','README.md', 'README.es.md', 'CONTRIBUTING.md', 'CONTRIBUTING.es.md', ...entries.map(s => s.path)]) {
   checkLinks(file, readFileSync(file, 'utf8'))
 }
 for (const suffix of ['', '.es']) {

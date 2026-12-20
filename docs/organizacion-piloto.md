@@ -2,7 +2,7 @@
 
 **Estado** — Preparación. La publicación del sitio no inscribe a participantes. El día 1 empieza cuando la persona coordinadora confirme la convocatoria. La duración del seguimiento es de 21 días naturales.
 
-[Panel y seguimiento de la semana 5](semana-5.md) · [Convocatoria y mensajes privados](convocatoria.md)
+[Registro de la semana 5](semana-5.md) · [Seguimiento e informe de la semana 6](semana-6.md) · [Convocatoria y mensajes privados](convocatoria.md)
 
 ## Prueba previa con tres lectores externos
 

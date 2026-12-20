@@ -25,7 +25,7 @@ The book is the *source*; the skill is the distillation. It is not a summary: a 
 
 ## Skills catalog
 
-[Browse catalog](https://skills-for-humans.org/#catalog) · [Pilot guide](https://skills-for-humans.org/en/pilot/) · [Coordinator tools (ES)](docs/semana-5.md)
+[Browse catalog](https://skills-for-humans.org/#catalog) · [Pilot guide](https://skills-for-humans.org/en/pilot/) · [Enrollment (ES)](docs/semana-5.md) · [Follow-up and report (ES)](docs/semana-6.md)
 
 <!-- catalog:start -->
 

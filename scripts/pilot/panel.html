@@ -27,7 +27,7 @@ label:has(input[type=checkbox]){flex-direction:row;align-items:center}input[type
 [hidden]{display:none!important}#editor{border:2px solid #33836d}#issue{width:140px}
 @media(max-width:500px){main,header>div{padding:14px}section,details{padding:15px}.row>span{flex-basis:100%}}
 </style></head>
-<body><header><div><div><small>SKILLS FOR HUMANS · SEMANA 5</small><h1>Coordinación del piloto</h1></div>
+<body><header><div><div><small>SKILLS FOR HUMANS · SEMANA 6</small><h1>Coordinación del piloto</h1></div>
 <div class="bar"><button id="open">Abrir registro</button><input type="file" id="file" accept=".json" hidden>
 <button class="primary" id="save">Guardar registro</button></div></div></header>
 <main>
@@ -42,6 +42,9 @@ label:has(input[type=checkbox]){flex-direction:row;align-items:center}input[type
 <div id="readers"></div><b id="readiness"></b></div></details>
 <section><div class="bar"><h2>Grupo principal</h2><button id="export">Descargar totales</button></div>
 <div id="metrics"></div><p id="detail"></p><div id="distribution" class="note"></div></section>
+<section><div class="bar"><h2>Seguimiento del grupo principal</h2><button id="interim" class="primary">Descargar informe intermedio</button></div>
+<p id="pending"></p><p id="quality" class="note"></p><h3>Revisión de dificultades</h3><div id="friction"></div>
+<p class="note">El informe refleja la situación actual. No contiene códigos, números de issue ni medidas individuales. Revisa los grupos pequeños antes de compartir.</p></section>
 <section><div class="bar"><h2>Registro y próximos controles</h2><button class="primary" id="add">Registrar participante</button></div>
 <p class="note">Se muestran primero los controles pendientes. El seguimiento es manual y privado. Las fechas posteriores al día 1 forman un grupo aparte.</p>
 <div id="list"></div></section>
@@ -57,6 +60,15 @@ label:has(input[type=checkbox]){flex-direction:row;align-items:center}input[type
 <label>Medida final<input id="final" maxlength="40" placeholder="Ej. 4/5"></label>
 <label>Principal obstáculo<select id="block"></select></label>
 <label>N.º de issue verificado y autorizado, opcional<input type="number" id="issue" min="1"></label></div>
+<h3>Historial de seguimiento</h3>
+<div id="history"></div><button type="button" id="undo" hidden>Quitar último control</button>
+<p class="note">Actualiza primero los días acumulados. Elige un resultado para añadir un control al aplicar. Una falta de respuesta puntual no implica abandono. No se envían mensajes.</p>
+<div class="grid">
+<label>Fecha de contacto<input type="date" id="contact"></label>
+<label>Resultado<select id="outcome"><option value="">Sin nuevo control</option></select></label>
+<label>Dificultad en el control<select id="difficulty"></select></label>
+<label>Próximo contacto opcional<input type="date" id="due"></label></div>
+<p id="advice" class="note"></p>
 <div id="checks" class="bar"></div>
 <p class="note">Pendiente indica inscripción sin primer ejercicio. Usa Cierre solo si confirmó el fin del periodo. Marca Sin respuesta tras el último intento de contacto. Para retirar el consentimiento elimina el registro.</p>
 <p id="problem" role="alert" class="danger"></p>

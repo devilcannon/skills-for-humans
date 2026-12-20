@@ -5,6 +5,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "interim": "node scripts/interim.mjs",
     "pilot": "node scripts/build-pilot.mjs",
     "test:pilot": "npm run pilot && node scripts/check-pilot.cjs",
     "smoke": "node scripts/smoke.mjs",

@@ -12,9 +12,11 @@ const options = (el,values) => values.forEach(v=>el.add(new Option(v,v)))
 for (const s of skills) $('skill').add(new Option(s.title+' · '+s.language.toUpperCase(),s.language+'/'+s.name))
 options($('state'),states)
 options($('block'),obstacles)
+let log=[]
 let db=empty(), dirty=false, current=null
 const edition = p => skills.find(s=>s.name===p.skill && s.language===p.lang)
 function apply(updated) {
+  updated.people.forEach(p=>validateReviews(p,today()))
   db=validate(updated,skills,today())
   dirty=true
   $('status').textContent='Cambios en memoria. Pulsa Guardar registro y conserva la copia más reciente.'
@@ -26,6 +28,7 @@ function requestClose() {
   return true
 }
 function render() {
+  dashboard()
   $('start').value=db.start
   $('start').disabled=!!db.people.length
   $('invited').value=db.invited
@@ -54,7 +57,7 @@ function render() {
   $('readiness').textContent=ready(db)?'Prueba previa superada.':'Falta confirmar tres recorridos autónomos, uno en móvil.'
   const s=summary(db)
   $('metrics').replaceChildren()
-  for (const [label,value] of Object.entries({'Invitados':s.invited,'Inscritos':s.registered,'Inicios':s.started,'Completados':s.completed,'Finalización':s.rate===null?'—':s.rate+' %','Abandonos':s.stopped,'Sin respuesta':s.silent})) {
+  for (const [label,value] of Object.entries({'Invitados':s.invited,'Inscritos':s.registered,'Inicios':s.started,'Completados':s.completed,'Sobre inicios':s.rate===null?'—':s.rate+' %','Abandonos':s.stopped,'Sin respuesta':s.silent})) {
     const card=node('div',label)
     card.append(node('b',value))
     $('metrics').append(card)
@@ -67,14 +70,16 @@ function render() {
   }
   $('list').replaceChildren()
   if (!db.people.length) $('list').append(node('p','Sin participantes registrados.'))
-  const schedule=p=>next(p)?.date ?? '9999-12-31'
+  const schedule=p=>agenda(p)?.date ?? '9999-12-31'
   for (const p of [...db.people].sort((a,b)=>schedule(a).localeCompare(schedule(b)))) {
-    const row=node('div'), control=next(p)
+    const row=node('div'), control=agenda(p)
     row.className='row'
     const who=node('span')
     who.append(node('b',p.code+(p.start!==db.start?' · Tardía':'')),node('br'),node('small',edition(p).title+' · '+p.lang+' v'+p.version))
     const action=node('span',control ? control.date+' · '+control.label : completed(p)?'Completado':p.status==='Cierre'?'Cierre parcial':p.status)
     if (control && control.date<=today()) action.className='due'
+    const last=p.reviews?.at(-1)
+    if (last) who.append(node('br'),node('small',last.date+' · '+last.outcome+' · '+last.block))
     const edit=node('button','Actualizar')
     edit.onclick=()=>openEditor(p)
     row.append(who,action,node('small',p.days+'/'+p.duration+' días'),edit)
@@ -103,6 +108,10 @@ function openEditor(p) {
   if (!requestClose()) return
   current=p
   $('person').reset()
+  log=[...(p?.reviews??[])]
+  clearReview()
+  $('advice').textContent=''
+  historyView()
   $('problem').textContent=''
   $('title').textContent=p?.code ?? 'Nueva inscripción consentida'
   $('date').value=p?.start ?? db.start
@@ -136,8 +145,9 @@ $('person').onsubmit=e=>{
     skill:s.name,lang:s.language,version:current?.version ?? s.version,duration:current?.duration ?? s.duration_days,
     start:$('date').value,consent:$('consent').value,status:$('state').value,days:+$('days').value,
     baseline:$('baseline').value.trim(),final:$('final').value.trim(),issue:+$('issue').value||null,
-    block:$('block').value,checked:[...$('checks').querySelectorAll(':checked')].map(b=>+b.value)}
+    reviews:draft(),block:$('block').value,checked:[...$('checks').querySelectorAll(':checked')].map(b=>+b.value)}
   try {
+    if (!$('outcome').value && ($('due').value || $('difficulty').value!=='Ninguno')) throw Error('Selecciona un resultado del control')
     apply({...db,people:current?db.people.map(r=>r.code===p.code?p:r):[...db.people,p]})
     $('editor').hidden=true
     $('list').scrollIntoView()
@@ -173,7 +183,9 @@ $('file').onchange=async()=>{
     const file=$('file').files[0]
     if (!file) return
     if (file.size>2000000) throw Error('Archivo demasiado grande')
-    db=validate(JSON.parse(await file.text()),skills,today())
+    const incoming=validate(JSON.parse(await file.text()),skills,today())
+    incoming.people.forEach(p=>validateReviews(p,today()))
+    db=incoming
     dirty=false
     render()
     $('status').textContent='Registro cargado en memoria. Las modificaciones requieren una nueva descarga.'
